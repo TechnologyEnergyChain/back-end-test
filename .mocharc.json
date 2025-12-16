@@ -1,0 +1,7 @@
+{
+  "require": ["ts-node/register"],
+  "extensions": ["ts"],
+  "watch-files": ["src/**/*.ts", "test/**/*.ts"],
+  "timeout": 5000,
+  "exit": true
+}
